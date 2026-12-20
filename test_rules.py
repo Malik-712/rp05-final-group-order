@@ -13,7 +13,7 @@ from rules import can_create, order_status
 LIMIT_CASES = [
     (3, 150, True),  # example: normal order
     (4, 100, True),  # TC1
-    # add TC1 and TC2 here, one per line
+    (4, 99, False),  # TC2
 ]
 
 # order_status(total_sar)  ->  "ready" or "on_hold"
